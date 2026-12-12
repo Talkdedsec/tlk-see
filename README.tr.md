@@ -10,6 +10,8 @@
   <a href="LICENSE">MIT</a>
 </p>
 
+<p align="center"><img src="docs/screenshot.png" alt="tlk-see tarayıcıda: çekilen dört kelime, yüzde dağılımı ve tarih" width="900"></p>
+
 # tlk-see
 
 TempleOS'un kahini, terminalinde. Terry A. Davis her tuşa basışta mikrosaniyelik

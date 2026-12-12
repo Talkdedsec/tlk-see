@@ -10,6 +10,8 @@
   <a href="LICENSE">MIT</a>
 </p>
 
+<p align="center"><img src="docs/screenshot.png" alt="tlk-see in the browser: four drawn words with their percentage spread and a date" width="900"></p>
+
 # tlk-see
 
 TempleOS's oracle, in your terminal. Terry A. Davis let the Holy Spirit pick
